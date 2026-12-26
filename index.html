@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ليدو النجوم</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body><h1>🎲 ليدو النجوم</h1>
+<section id="menu">
+<div class="panel"><h2>🤖 مع الكمبيوتر</h2><div id="levels"></div></div>
+<div class="panel"><h2>👥 مع الأصدقاء</h2>
+<label>عدد اللاعبين <select id="count"><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option></select></label>
+<label>القطع لكل لاعب <select id="pieces"><option>2</option><option selected>4</option></select></label>
+<label><input type="checkbox" id="special" checked> خانات خاصة 🚀🕳️</label>
+<div id="names"></div><button id="start">ابدأ اللعب</button></div>
+<p class="rules">تخرج القطعة برقم 6، والـ6 تمنحك رمية إضافية (ثلاث ستات متتالية تُلغي الدور). ضرب قطعة الخصم يعيدها لقاعدتها ويمنحك رمية. ⭐ خانة آمنة، 🚀 تقدّم 3، 🕳️ تراجع 3. للوصول إلى المركز تحتاج العدد المضبوط.</p>
+</section>
+<section id="game" hidden>
+<p id="title"></p><p id="turn" aria-live="polite"></p>
+<svg id="board" viewBox="0 0 1000 1000" role="img" aria-label="لوحة ليدو"></svg>
+<div><button id="dice" aria-label="ارم النرد">🎲</button></div><div id="choices"></div><p id="msg" aria-live="polite"></p>
+<button id="back">🏠 القائمة</button></section>
+<script src="script.js"></script></body></html>

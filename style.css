@@ -1,0 +1,10 @@
+*{box-sizing:border-box}body{margin:0;padding:12px;min-height:100vh;background:radial-gradient(circle at 50% 0,#2a1a5e,#070b1f 60%);color:#eef2ff;font:16px/1.7 Cairo,sans-serif;text-align:center}
+h1{margin:0;color:#22d3ee}#menu{max-width:760px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}[hidden]{display:none!important}
+.panel{background:#ffffff0d;border:1px solid #22d3ee44;border-radius:18px;padding:14px}.rules{grid-column:1/-1;font-size:14px}label{display:block;margin:6px}
+button,select,input{font:inherit;color:inherit;background:#1b2150;border:1px solid #22d3ee66;border-radius:12px;padding:6px 12px;margin:3px}
+button{cursor:pointer}button:hover:enabled{box-shadow:0 0 14px #22d3ee}button:disabled{opacity:.45;cursor:default}
+#levels button{display:block;width:100%}
+#board{width:100%;max-width:min(680px,75vh)}#turn{font-weight:900;font-size:1.3rem;margin:4px}
+#dice{font-size:3.5rem;width:100px;height:100px;line-height:1}#dice.roll{animation:spin .4s}@keyframes spin{to{transform:rotate(360deg)}}
+.move{cursor:pointer}.ring{fill:none;stroke:#fff;stroke-width:4;animation:blink .8s infinite}@keyframes blink{50%{opacity:.2}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
